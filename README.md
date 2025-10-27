@@ -17,13 +17,13 @@ We're currently working on some docs for the codebase (explaining where function
 
 # Getting started
 
-Make sure you have the [Angular CLI](https://github.com/angular/angular-cli#installation) installed globally. You can `npm install --legacy-peer-deps` to resolve all dependencies (should take a couple of seconds).
+Make sure you have the [Angular CLI](https://github.com/angular/angular-cli#installation) installed globally. Run `npm install` to install all dependencies (should take a couple of seconds).
 
 Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
 
 ### Building the project
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `-prod` flag for a production build.
+Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use `ng build --configuration production` for a production build.
 
 ## Functionality overview
 
